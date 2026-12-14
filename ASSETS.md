@@ -22,7 +22,7 @@ Cartoon Racer, Mercedes-AMG GT3 Red Bull Racing, 2015 Dodge Challenger LB Perfor
 
 Additional supplied models: 2025 BMW M4 GT3 Evo (G82), BMW M3 GTR Razor, BMW E34 Stance Style, and Mazda Furai. Their original liveries are the defaults.
 
-The customizable racer is generated in code.
+Two supplied driver models are bundled under public/drivers. Runtime code also supplies fallback geometry.
 
 Night District adds the five user-supplied GLBs: Nissan GT S14 Drift, Pandem Mazda RX-8, GTA Spano Patrol, Ford Shelby GT500 Patrol and Super Low-Poly Background Buildings. Large embedded textures in several cars were resized for the offline build.
 
